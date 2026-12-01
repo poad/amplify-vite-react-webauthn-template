@@ -29,8 +29,8 @@
     "aws-cdk-lib": "^2.278.0",
     "constructs": "^10.8.1",
     "esbuild": "^0.28.2",
-    "oxfmt": "^0.79.0",
-    "oxlint": "^1.94.0",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "vite": "^8.3.8"
@@ -38,12 +38,12 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.23.0",
+      "version": "12.25.1",
       "onFail": "download"
     },
     "runtime": {
       "name": "node",
-      "version": "^26.13.1",
+      "version": "^26.14.0",
       "onFail": "download"
     }
   },
