@@ -20,6 +20,7 @@ overrides:
   chokidar: '>=5'
   cross-spawn@>=7.0.0 <7.1.0: ^7.1.0
   csv-parse@<7.0.2: ^7.0.2
+  glob@<=14.0.5: ^14.0.6
   glob@>=9.0.0 <=14.0.1: ^14.0.2
   graphql: '>=6'
   handlebars@>=3.0.0 <=4.7.9: ^4.7.10
